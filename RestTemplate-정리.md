@@ -230,32 +230,3 @@ ResponseEntity<byte[]> responseEntity = restTemplate.exchange(downloadUrl, HttpM
     HttpMessageConverterExtractor<T> responseExtractor = new HttpMessageConverterExtractor<>(responseType, getMessageConverters(), logger);
     return execute(url, HttpMethod.POST, requestCallback, responseExtractor, uriVariables);
     ```
-
----
-
-@Override
-@Nullable
-public <T> T execute(String url, HttpMethod method, @Nullable RequestCallback requestCallback,
-        @Nullable ResponseExtractor<T> responseExtractor, Object... uriVariables) throws RestClientException {
-
-    URI expanded = getUriTemplateHandler().expand(url, uriVariables);
-    return doExecute(expanded, method, requestCallback, responseExtractor);
-}
-
-@Override
-@Nullable
-public <T> T execute(String url, HttpMethod method, @Nullable RequestCallback requestCallback,
-        @Nullable ResponseExtractor<T> responseExtractor, Map<String, ?> uriVariables)
-        throws RestClientException {
-
-    URI expanded = getUriTemplateHandler().expand(url, uriVariables);
-    return doExecute(expanded, method, requestCallback, responseExtractor);
-}
-
-@Override
-@Nullable
-public <T> T execute(URI url, HttpMethod method, @Nullable RequestCallback requestCallback,
-        @Nullable ResponseExtractor<T> responseExtractor) throws RestClientException {
-
-    return doExecute(url, method, requestCallback, responseExtractor);
-}
