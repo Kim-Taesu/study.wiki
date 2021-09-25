@@ -1,3 +1,6 @@
 - [JUnit 정리](https://github.com/Kim-Taesu/study/wiki/Junit-5-%EA%B0%84%EB%8B%A8-%EC%A0%95%EB%A6%AC)
 - [Spring boot RestTemplate 정리](https://github.com/Kim-Taesu/study/wiki/RestTemplate-%EC%A0%95%EB%A6%AC)
 - [쿠버네티스 정리](https://github.com/Kim-Taesu/study/wiki/%EC%BF%A0%EB%B2%84%EB%84%A4%ED%8B%B0%EC%8A%A4-%EC%A0%95%EB%A6%AC)
+- [apache Proxy 설정 정리](https://github.com/Kim-Taesu/study/wiki/apache-Proxy-%EC%84%A4%EC%A0%95-%EC%A0%95%EB%A6%AC)
+- [Spring framework core 정리](https://github.com/Kim-Taesu/study/wiki/Spring-framework-core-%EC%A0%95%EB%A6%AC)
+- [WebClient 간단 정리](https://github.com/Kim-Taesu/study/wiki/WebClient-%EA%B0%84%EB%8B%A8-%EC%A0%95%EB%A6%AC)
